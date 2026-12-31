@@ -1,0 +1,28 @@
+name: Deploy to Cloudflare
+# Deploys the site on every push to main (and on demand from the Actions tab).
+# Needs one repository secret: CLOUDFARE_API_TOKEN_NEW5DEC26 (or CLOUDFLARE_API_TOKEN) (the account ID is in wrangler.toml).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: travellog-deploy
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check content files
+        run: for f in public/*.js public/books/*.js; do node --check "$f"; done
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFARE_API_TOKEN_NEW5DEC26 || secrets.CLOUDFLARE_API_TOKEN || secrets.CLOUDFARE_API_TOKEN }}
+          wranglerVersion: '4'
+          command: deploy

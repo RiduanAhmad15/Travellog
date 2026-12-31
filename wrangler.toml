@@ -1,0 +1,12 @@
+name = "travellog"
+compatibility_date = "2026-06-01"
+account_id = "da4af401123c872fd6e9818ea1d53240"
+
+# Custom address on the listedin.org domain.
+workers_dev = true
+routes = [{ pattern = "travellog.listedin.org", custom_domain = true }]
+
+# Static site: everything in public/ is served as-is.
+[assets]
+directory = "./public"
+not_found_handling = "single-page-application"
