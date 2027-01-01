@@ -49,7 +49,7 @@ export default {
         "The painter Rembrandt was born in Leiden in 1606."
       ],
       text: [
-        "The two of us had kept a secret for weeks. Our second daughter was flying in from Singapore, and we hadn’t told any of the four children until very nearly the moment itself. We said goodbye to Germany, rolled into Utrecht by lunchtime and hurried to Schiphol.",
+        "Some surprises are planned for months. Ours came together in a few hours. Our second daughter was flying in from Singapore, and when her flight was delayed, we realised that our own train from Germany would get us to Schiphol just in time to meet her. So the two of us kept it quiet and told none of the four children until very nearly the moment itself. We said goodbye to Germany, rolled into Utrecht by lunchtime and hurried on to the airport.",
         "We arrived a few minutes late. Our second daughter had already cleared customs and was looking about for us, and our eldest, coming from Leiden, had been held up buying biscuits. Then, in a flurry of waving, gasps and hugs, everyone found everyone, and for the first time in months the whole family stood together in one place. We took her luggage back to De Vink, then went out for burgers and shakes near Leiden Centraal and wandered through Leiden’s Christmas markets, glowing along the canals. We were all together at last."
       ] },
   { towns: ['Utrecht','Leiden','Delft'], scene: 'delft', glance: '📍 Utrecht · Leiden · Delft  ·  🕌 Sultan Ahmet  ·  🏺 Delft Blue  ·  👫 cousins’ reunion  ·  ✨ Christmas lights', dates: ['2026-12-21'], title: "Delft Blue & a Cousins’ Reunion",
