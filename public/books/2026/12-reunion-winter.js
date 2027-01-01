@@ -42,15 +42,15 @@ export default {
         "We slipped out of Köln at twenty past seven. Bonn gave us warm bread, Beethoven on his pedestal and, at the Old Town Hall, couples stepping out newly married into the winter sun. There were bargains at TK Maxx, sweets at the Haribo store and a fishy lunch.",
         "Then on to Koblenz, where a cable car lifted us high over the Rhine to the fortress of Ehrenbreitstein. From the top we watched two great rivers meet. We walked the old town, took the train home and ended the day the way all real travellers do: with laundry."
       ] },
-  { towns: ['Utrecht','Schiphol','Leiden'], scene: 'welcome', glance: '📍 Utrecht · Schiphol · Leiden  ·  🎉 surprise welcome  ·  🎄 market', dates: ['2026-12-20'], title: "A Surprise at Schiphol",
+  { towns: ['Utrecht','Schiphol','Leiden'], scene: 'welcome', glance: '📍 Köln → Utrecht → Schiphol → Leiden  ·  🤫 the secret arrival  ·  🍔 burgers & shakes  ·  👨‍👩‍👧‍👧 all together', dates: ['2026-12-20'], title: "All Together at Last",
     notes: [
         "Schiphol was built on the bed of a drained lake and lies about three metres below sea level.",
         "Leiden University, founded in 1575, is the oldest university in the Netherlands.",
         "The painter Rembrandt was born in Leiden in 1606."
       ],
       text: [
-        "We said goodbye to Germany and rolled into Utrecht by lunchtime. Then, at half past two, came the moment the whole trip had been quietly waiting for: a surprise welcome at Schiphol. There were hugs and squeals, and a few happy tears.",
-        "Together at last, we went to Leiden for an early dinner at De Vink, then wandered the Leiden Christmas market while the canal lights shimmered on the water."
+        "We said goodbye to Germany and rolled into Utrecht by lunchtime, with a secret we had kept very carefully indeed. Our second daughter was flying in from Singapore, and we had told no one, least of all our eldest, who had spent the last months studying in Leiden and had no idea what was coming.",
+        "At half past two we stood at Schiphol arrivals and watched the doors until, at last, there she was. Then the three of us went to Leiden to find our eldest. The surprise worked perfectly, with gasps, hugs and a few happy tears. That night, at a burger-and-shakes place in the heart of Leiden, the whole family sat around one table for the first time in months. Afterwards we wandered the Leiden Christmas market under the canal lights, all of us together at last."
       ] },
   { towns: ['Utrecht','Leiden','Delft'], scene: 'delft', glance: '📍 Utrecht · Leiden · Delft  ·  🕌 Sultan Ahmet  ·  🍜 Thai supper', dates: ['2026-12-21'], title: "Domes, Towers & a Thai Supper",
     notes: [
