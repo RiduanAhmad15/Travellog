@@ -39,8 +39,8 @@ export default {
         "Koblenz takes its name from the Latin Confluentes, the meeting place of the Rhine and the Moselle. The cable car was built for the 2011 Federal Garden Show."
       ],
       text: [
-        "We slipped out of Köln at twenty past seven. Bonn gave us warm bread, Beethoven on his pedestal and, at the Old Town Hall, couples stepping out newly married into the winter sun. There were bargains at TK Maxx, sweets at the Haribo store and a fishy lunch.",
-        "Then on to Koblenz, and the moment that stole the day. The cable car lifted us slowly over the wide, shining Rhine and up to the fortress of Ehrenbreitstein. The view from the top was simply mesmerising: two great rivers meeting far below, the old town spread out like a map and the hills rolling away into the haze. Nobody spoke for quite a while. Afterwards we walked the old town, took the train home and ended the day the way all real travellers do: with laundry."
+        "We slipped out of Köln at twenty past seven. Bonn gave us warm bread, Beethoven on his pedestal and, at the Old Town Hall, couples stepping out newly married into the winter sun. There were bargains at TK Maxx, sweets at the Haribo store, a fishy lunch and, of course, yet another Christmas market. We were beginning to suspect that Germany keeps one hidden round every corner.",
+        "Then on to Koblenz, where a cable car lifted us slowly over the wide, grey-green Rhine to the fortress of Ehrenbreitstein. The ride up and the view from the ramparts were simply mesmerising: the old town below, the two great rivers meeting at the Deutsches Eck and the hills folding away into the mist. We walked the old town, took the train home and ended the day the way all real travellers do: with laundry."
       ] },
   { towns: ['Utrecht','Schiphol','Leiden'], scene: 'welcome', glance: "📍 Köln → Utrecht → Schiphol → Leiden  ·  🤫 the secret arrival  ·  🍪 the biscuit delay  ·  🎄 Leiden market", dates: ['2026-12-20'], title: "All Together at Last",
     notes: [
@@ -49,8 +49,8 @@ export default {
         "The painter Rembrandt was born in Leiden in 1606."
       ],
       text: [
-        "We said goodbye to Germany and rolled into Utrecht by lunchtime, carrying a secret. Only the two of us, the parents, knew that our second daughter was flying in from Singapore. We had kept it from the rest of the children until almost the very last moment.",
-        "At Schiphol she cleared customs while we, of course, were running a few minutes late. Our eldest, who had come from Leiden to meet us, was held up too, because she had stopped to buy biscuits. One by one we found each other in the arrivals hall, with gasps, hugs and a few happy tears, until at last the whole family was standing together in one place. We took the luggage to De Vink, then went into the centre of Leiden for dinner, where, naturally, yet another Christmas market was twinkling beside the canals."
+        "The two of us had kept a secret for weeks. Our second daughter was flying in from Singapore, and we hadn’t told any of the four children until very nearly the moment itself. We said goodbye to Germany, rolled into Utrecht by lunchtime and hurried to Schiphol.",
+        "We arrived a few minutes late. Our second daughter had already cleared customs and was looking about for us, and our eldest, coming from Leiden, had been held up buying biscuits. Then, in a flurry of waving, gasps and hugs, everyone found everyone, and for the first time in months the whole family stood together in one place. We took her luggage back to De Vink, then went out for burgers and shakes near Leiden Centraal and wandered through Leiden’s Christmas markets, glowing along the canals. We were all together at last."
       ] },
   { towns: ['Utrecht','Leiden','Delft'], scene: 'delft', glance: '📍 Utrecht · Leiden · Delft  ·  🕌 Sultan Ahmet  ·  🍜 Thai supper', dates: ['2026-12-21'], title: "Domes, Towers & a Thai Supper",
     notes: [
@@ -60,7 +60,7 @@ export default {
       ],
       text: [
         "Breakfast was at seven, followed by two unhurried hours in Utrecht’s old town. By half past one we were back in Leiden at De Vink, and an hour later in Delft.",
-        "We visited the Sultan Ahmet Mosque, then lost ourselves in Delft’s old town, all canals and crooked gables. There was coffee at Illy and a supper at The Best Thai Food that lived up to its name. The night ended back in Utrecht among the shops of Hoog Catharijne."
+        "We visited the Sultan Ahmet Mosque, then lost ourselves in Delft’s old town, all canals and crooked gables, with a Christmas market twinkling in the square. There was coffee at Illy and a supper at The Best Thai Food that lived up to its name. The night ended back in Utrecht among the shops of Hoog Catharijne."
       ] },
   { towns: ['Rotterdam','Brussels','Lille'], scene: 'brussels', glance: "📍 Rotterdam · Brussels · Lille  ·  🍟 Grand-Place fries  ·  🎄 two more markets  ·  🇫🇷 a French evening", dates: ['2026-12-22'], title: "Three Countries in a Day",
     notes: [
@@ -72,15 +72,15 @@ export default {
         "After coffee at Java we left Utrecht and travelled by way of Rotterdam to Brussels. Lunch was a cone of fries beside the Grand-Place, where the guild houses gleam with so much gold they look almost invented. Then, as had become our habit, we wandered into a Christmas market, this time the great Winter Wonders.",
         "Not content with two countries in one day, we caught a train to Lille in France, and there was another market waiting for us, of course. We had dinner at Krousty Bowl and went shopping at Westfield, then rode back to Brussels, quite certain we had stretched one day further than days are meant to go."
       ] },
-  { towns: ['Dinant','Gent','Brussels'], scene: 'dinant', glance: "📍 Dinant · Gent · Brussels  ·  🚆 a scenic valley ride  ·  🏰 a fairy-tale citadel  ·  🎄 Winter Wonders again", dates: ['2026-12-23'], title: "A Fairy-Tale Town Beneath the Cliff",
+  { towns: ['Dinant','Gent','Brussels'], scene: 'dinant', glance: "📍 Dinant · Gent · Brussels  ·  🚆 a scenic valley ride  ·  🏰 a fairy-tale citadel  ·  🎄 Winter Wonders again", dates: ['2026-12-23'], title: "The Fairy-Tale Town Beneath the Cliff",
     notes: [
         "Dinant is the birthplace of Adolphe Sax, who invented the saxophone, which is why giant saxophones line its bridge. Its citadel is reached by 408 steps.",
         "Gent’s St Bavo’s Cathedral holds the famous Ghent Altarpiece, painted by the Van Eyck brothers and finished in 1432. The Gravensteen castle dates from 1180.",
         "The Galeries Royales Saint-Hubert opened in 1847 and are among the oldest covered shopping arcades in Europe."
       ],
       text: [
-        "We set off early on a train that ran very late, but the ride itself was a gift: the line follows the river valley south through wooded hills and little stone villages. It brought us at last to Dinant, a fairy-tale place of a town. It sits along the Meuse beneath a towering cliff, with its citadel perched on top like a castle from a storybook and scenery at every turn. We explored and had lunch there, quite enchanted.",
-        "By three we were in Gent, taking the tram into a centre of spires and gabled houses, with time for shopping and coffee. Back in Brussels that evening we went to the Winter Wonders market once more, then to the glass-roofed Galeries Royales Saint-Hubert and the gardens of the Royal Palace, and we were home by ten."
+        "An early start and a train that ran very late carried us south through one of the most beautiful rides of the whole trip, past river valleys, wooded hills and little stone villages. At last we reached Dinant, and it was like stepping into a fairy tale: a town of coloured houses along the Meuse, an onion-domed church and a castle-like citadel perched on the cliff above. The scenery was superb, and worth every delayed minute. We explored and had lunch there.",
+        "By three we were in Gent, taking the tram into a centre of spires and gabled houses, with time for shopping and coffee. Back in Brussels that evening we went to yet another Christmas market, Winter Wonders, then the glass-roofed Galeries Royales Saint-Hubert and the gardens of the Royal Palace, and we were home by ten."
       ] },
   { towns: ['Brussels','Amsterdam'], scene: 'amsterdam', glance: "📍 Brussels → Amsterdam  ·  🖼️ Museumplein market  ·  🤒 a poorly Christmas  ·  💪 on the mend", dates: ['2026-12-24', '2026-12-25'], title: "Christmas in Amsterdam",
     notes: [
@@ -89,18 +89,18 @@ export default {
         "The canals of Amsterdam’s old centre are a UNESCO World Heritage Site."
       ],
       text: [
-        "On Christmas Eve we ran past the Royal Palace and its park one last time, checked out before noon and took the train north to Amsterdam. That evening the Rijksmuseum stood lit up over yet another Christmas market, this time on Museumplein.",
-        "Christmas Day did not go quite to plan. A few of us fell ill with vomiting, and the day became one of rest, care and gentle recovery. By the afternoon the worst had passed. We managed lunch at Centraal and a quiet walk through streets hushed for the holiday, then a slow stroll around Amsterdam Zuid. It was not the Christmas we had imagined, but we were together, and we were mending."
+        "On Christmas Eve we ran past the Royal Palace and its park one last time, checked out before noon and took the train north to Amsterdam. That evening the Rijksmuseum stood lit up over the Christmas market on Museumplein, the brightest of all the markets we had stumbled into so far.",
+        "Christmas Day did not go quite to plan. A few of us fell ill with a stomach bug, and there was more vomiting than anyone would choose for a holiday. We slowed right down, with a late start, a gentle lunch at Centraal and plenty of rest at the hotel. By the afternoon the worst had passed, and those who were well enough took a slow stroll around Amsterdam Zuid. Everyone soon recovered, and we count that as the best Christmas present of all."
       ] },
-  { towns: ['Amsterdam','Groningen'], scene: 'groningen', glance: "📍 Amsterdam → Groningen  ·  ✈️ farewell to Mum & the youngest  ·  ✨ fairy-tale lights  ·  🎡 Ferris wheel", dates: ['2026-12-26'], title: "A Storybook Town Called Groningen",
+  { towns: ['Amsterdam','Groningen'], scene: 'groningen', glance: "📍 Amsterdam → Groningen  ·  ✈️ farewell to Mum & the youngest  ·  ✨ fairy-tale lights  ·  🎡 Ferris wheel", dates: ['2026-12-26'], title: "A Fairy-Tale Town Called Groningen",
     notes: [
         "Groningen’s Martinitoren is about 97 metres tall, and locals fondly call it “d’Olle Grieze”, the old grey one.",
         "The University of Groningen was founded in 1614, and students make up about a quarter of the city’s people.",
         "The Forum, opened in 2019, is a cultural building with a rooftop terrace and views across the whole town."
       ],
       text: [
-        "The day began with a goodbye. We took my wife and our youngest to the airport for their flight home to Singapore, with long hugs at the gate and promises to send photos. After coffee at Laundryboy in Zuid, the rest of us took the long train north to Groningen, not quite knowing what to expect.",
-        "What we found was a storybook town: pretty, lively and far more impressive than any of us had imagined. Strings of fairy-tale lights hung over its streets and squares, and every corner seemed to glow. We met at the Grote Markt, checked in at The Market Hotel and had an Indonesian dinner at Dapoer Djamber. Then we explored the winter market, rode the Ferris wheel high above the glittering rooftops and ended at the Forum, with the whole town shining below."
+        "The day began with a goodbye. We took my wife and our youngest to the airport for their flight home to Singapore, then had a quiet coffee at Laundryboy in Zuid before the long train north to Groningen, not quite knowing what to expect.",
+        "What we found was a fairy tale. The whole town was strung with lights, the Grote Markt glittered and the winter market hummed with music and warm smells. It was pretty, lively and far more impressive than any of us had imagined. We checked in at The Market Hotel, which turned out to be a real gem, and had an Indonesian dinner at Dapoer Djamber. Then we rode the Ferris wheel high above the glowing rooftops and ended at the Forum, with the whole storybook town shining below."
       ] },
   { towns: ['Groningen','Zwolle','Leiden','Amsterdam'], scene: 'zwolle', glance: "📍 Groningen · Zwolle · Leiden · Amsterdam  ·  🍳 a superb hotel breakfast  ·  🏰 the Sassenpoort  ·  🍛 House of Kopi", dates: ['2026-12-27'], title: "Zwolle Does Not Disappoint",
     notes: [
@@ -109,8 +109,8 @@ export default {
         "The tower of the Onze Lieve Vrouwekerk is nicknamed the Peperbus, or pepper pot, because of its shape."
       ],
       text: [
-        "Breakfast at The Market Hotel was superb: the kind you remember long after the trip is over, in a hotel that had treated us wonderfully. We took one last walk through Groningen’s lit-up streets before checking out at eleven and heading south.",
-        "We broke the journey at Zwolle, half expecting a quick stop, and Zwolle did not disappoint. Its old Hanseatic streets, grand town gate and cosy corners won us over at once. Lunch at House of Kopi tasted a little of Indonesia. By half past four we were back at De Vink in Leiden, and by half past six we had checked in at nhow RAI in Amsterdam, ready for the final chapters."
+        "Breakfast at The Market Hotel was superb, the kind of spread that makes you want to stay another night. After one last walk through Groningen’s lit-up streets we checked out at eleven and headed south.",
+        "We broke the journey at Zwolle, half expecting a quick stop, and Zwolle did not disappoint. Its old Hanseatic streets, grand town gate and cosy corners, with yet another Christmas market tucked among them, won us over at once. Lunch at House of Kopi tasted a little of Indonesia. By half past four we were back at De Vink in Leiden, and by half past six we had checked in at nhow RAI in Amsterdam, ready for the final chapters."
       ] },
   { towns: ['Amsterdam', 'Zandvoort'], scene: 'zandvoort', glance: "📍 Zandvoort · Amsterdam  ·  🌊 sea wind  ·  🏁 F1 circuit  ·  ⛸️ ice rink  ·  🎄 RAI winter festival", dates: ['2026-12-28'], title: "Sea Wind, a Silent Circuit & the Lights of Museumplein",
     notes: [
