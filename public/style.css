@@ -16,11 +16,15 @@ a { color: inherit; }
 .top { text-align: center; padding: 18px 16px 4px; }
 .brand { text-decoration: none; font: 800 2rem/1 var(--display); letter-spacing: .02em; }
 .brand .b1 { color: var(--paper); } .brand .b2 { color: var(--mustard); font-style: italic; margin-left: 4px; }
-.by { font-size: .78rem; color: #d9c7a3; margin-top: 4px; letter-spacing: .04em; }
-.shelf { display: flex; gap: 10px; overflow-x: auto; padding: 12px 14px 14px; scroll-snap-type: x proximity; justify-content: safe center; }
-.shelf .year { flex: 0 0 auto; display: flex; align-items: center; }
-.shelf .year span { writing-mode: vertical-rl; transform: rotate(180deg); font: 700 .95rem var(--display); color: var(--mustard); letter-spacing: .18em; border-left: 2px solid #ffffff22; padding-left: 6px; }
-/* spines */ .spine { scroll-snap-align: start; display: flex; gap: 10px; align-items: center; text-decoration: none; flex: 1 1 0; min-width: 158px; max-width: 250px;
+.by { font: italic 600 .95rem var(--display); color: var(--mustard); margin-top: 6px; letter-spacing: .03em; }
+.shelf { padding: 10px 14px 14px; }
+.years { display: flex; gap: 8px; justify-content: center; margin-bottom: 10px; }
+.yr { text-decoration: none; display: flex; align-items: center; gap: 6px; font: 700 1rem var(--display); color: #d9c7a3; border: 1.5px solid #ffffff26; border-radius: 10px; padding: 6px 12px; background: #ffffff0a; }
+.yr small { font: 500 .7rem var(--serif); opacity: .8; }
+.yr .fold { font-size: 1rem; }
+.yr.on { color: var(--ink); background: var(--mustard); border-color: var(--mustard); }
+.spines { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 4px; justify-content: safe center; }
+/* spines */ .spine { scroll-snap-align: start; display: flex; gap: 10px; align-items: center; text-decoration: none; flex: 0 0 auto; width: 200px;
   background: #ffffff10; border: 1.5px solid #ffffff22; border-radius: 10px; padding: 7px 12px 7px 7px; transition: .2s; }
 .spine.on { background: var(--paper2); color: var(--ink); border-color: var(--mustard); box-shadow: 0 6px 18px #0006; }
 .spine.soon { opacity: .85; } .spine.soon .sp-art { filter: grayscale(.6) sepia(.3); }

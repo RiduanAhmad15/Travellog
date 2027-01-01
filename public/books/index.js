@@ -1,4 +1,14 @@
-// The shelf: newest first. Add a new book file here to put it on the shelf.
-import dec2026 from './dec2026.js';
-import aug2026 from './aug2026.js';
-export const SHELF = [dec2026, aug2026];
+// The shelf: one folder per year, one file per adventure (newest first).
+// To add an adventure: create books/<year>/<month>-<name>.js and list it below.
+import reunionWinter from './2026/12-reunion-winter.js';
+import sendOffSummer from './2026/08-send-off-summer.js';
+import perth from './2026/06-perth-family-trip.js';
+import jakarta from './2026/06-jakarta-trip.js';
+import jeju from './2025/06-jeju-mountain-climb.js';
+import klShopping from './2025/05-kl-shopping-trip.js';
+
+export const YEARS = [
+  { year: 2026, books: [reunionWinter, sendOffSummer, perth, jakarta] },
+  { year: 2025, books: [jeju, klShopping] }
+];
+export const SHELF = YEARS.flatMap(y => y.books);

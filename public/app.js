@@ -1,4 +1,4 @@
-import { SHELF } from './books/index.js';
+import { SHELF, YEARS } from './books/index.js';
 import { storyTile, storyArt, STORY_DEFS } from './art.js';
 
 const $ = s => document.querySelector(s);
@@ -10,12 +10,15 @@ document.body.insertAdjacentHTML('afterbegin', STORY_DEFS);
 
 // ---------- shelf ----------
 function renderShelf(active) {
-  const years = [...new Set(SHELF.map(b => b.year))];
-  $('#shelf').innerHTML = years.map(y => `<div class="year"><span>${y}</span></div>${SHELF.filter(b => b.year === y).map(b => `
+  const cur = SHELF.find(b => b.id === active), yr = cur ? cur.year : YEARS[0].year;
+  const Y = YEARS.find(y => y.year === yr);
+  $('#shelf').innerHTML = `<div class="years" role="tablist">${YEARS.map(y => `<a class="yr${y.year === yr ? ' on' : ''}" role="tab" href="#/${(y.books.find(b => !b.comingSoon) || y.books[0]).id}"><span class="fold">📁</span>${y.year}<small>${y.books.length} adventure${y.books.length > 1 ? 's' : ''}</small></a>`).join('')}</div>
+    <div class="spines">${Y.books.map(b => `
     <a class="spine${b.id === active ? ' on' : ''}${b.comingSoon ? ' soon' : ''}" href="#/${b.id}">
       <span class="sp-art">${storyTile(b.cover, b.title)}</span>
       <span class="sp-txt"><b>${esc(b.title)}</b><small>${esc(b.month)}${b.comingSoon ? ' · coming soon' : ''}</small></span>
-    </a>`).join('')}`).join('');
+    </a>`).join('')}</div>`;
+  $('#shelf .spine.on')?.scrollIntoView({ block: 'nearest', inline: 'center' });
 }
 
 // ---------- pages of a book ----------
@@ -51,7 +54,7 @@ function pagesOf(b) {
   });
   const towns = new Set(b.chapters.flatMap(c => c.towns || []));
   const days = new Set(b.chapters.flatMap(c => c.dates));
-  const next = SHELF.find(x => x.id !== b.id);
+  const next = SHELF.filter(x => x.id !== b.id && !x.comingSoon)[0] || SHELF.find(x => x.id !== b.id);
   P.push({ kind: 'end', html: `<div class="end-page"><div class="end-mark">~ The End ~</div>
     <div class="end-stats"><span><b>${days.size}</b>days</span><span><b>${b.chapters.length}</b>chapters</span><span><b>${towns.size}</b>towns</span></div>
     <p class="lead">${esc(b.title)} · ${esc(b.month)}</p>
@@ -96,7 +99,7 @@ function layout(instant) {
   $('#prev').disabled = cur === 0; $('#next').disabled = cur === pages.length - 1;
   const want = `#/${book.id}/${cur + 1}`;
   if (location.hash !== want) history.replaceState(null, '', want);
-  document.title = `${pages[cur].title ? pages[cur].title + ' · ' : ''}${book.title} · Travel Log`;
+  document.title = `${pages[cur].title ? pages[cur].title + ' · ' : ''}${book.title} · Family Luggage’s Stories`;
 }
 function go(i) { if (i < 0 || i >= pages.length || i === cur) return; cur = i; layout(false); }
 function bindSwipe(el) {
