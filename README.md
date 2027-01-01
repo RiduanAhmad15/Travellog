@@ -8,7 +8,7 @@ Each book reads like a short picture book. Every page has a square drawing in a 
 | Book | Month | Status |
 |---|---|---|
 | **The Reunion Winter**: a family, together again in Europe | December 2026 | 14 chapters |
-| **The Send-Off Summer**: settling a daughter into her exchange abroad | August 2026 | parked, coming soon |
+| **The Send-Off Summer**: settling our eldest into her exchange abroad | August 2026 | 11 chapters, Van Gogh-inspired summer art |
 
 ## Linking from the vlog
 Every page has its own address, e.g. `https://travellog.listedin.org/#/dec2026/5` (Chapter III).

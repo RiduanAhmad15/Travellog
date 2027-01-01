@@ -67,6 +67,7 @@ function openBook(id, page = 1) {
   pages = pagesOf(book);
   cur = Math.max(0, Math.min(pages.length - 1, page - 1));
   renderShelf(book.id);
+  $('#reader').className = book.theme ? 'theme-' + book.theme : '';
   $('#reader').innerHTML = `
     <div class="book" id="book">${pages.map((p, i) => `<section class="page ${p.kind}" data-i="${i}" aria-label="Page ${i + 1}"><div class="paper">${p.html}</div><div class="pno">${i ? i + 1 : ''}</div></section>`).join('')}</div>
     <div class="controls">

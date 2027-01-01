@@ -104,3 +104,26 @@ a { color: inherit; }
   .cover h1 { font-size: 1.8rem; }
 }
 @media (prefers-reduced-motion: reduce) { .page { transition: none; } }
+
+/* ---------- summer theme (The Send-Off Summer): sunflower yellow, cobalt, garden green ---------- */
+.theme-summer .paper { background-color: #fdf8e6; background-image: radial-gradient(#24417e10 1px, transparent 1.2px), linear-gradient(90deg, #24417e1c 0, transparent 22px, transparent calc(100% - 10px), #24417e10); }
+.theme-summer .book::before { background: #f2dfa0; }
+.theme-summer .pg-kick, .theme-summer .cv-kick, .theme-summer .toc-n { color: #3f6fb5; }
+.theme-summer .paper h2, .theme-summer .cover h1 { color: #1f3266; }
+.theme-summer .story p { color: #2b2f45; }
+.theme-summer .story p.drop::first-letter { color: #e59a2b; }
+.theme-summer .tile { background: #f4c63d; border-color: #1f3266; box-shadow: 3px 4px 0 #24417e2e; }
+.theme-summer .tile svg { border-color: #1f3266; }
+.theme-summer .glance { color: #24417e; background: #fbeeb8; border-color: #24417e55; }
+.theme-summer .page.cover .paper { background-color: #f9e9a8; }
+.theme-summer .cover { border-color: #1f3266; }
+.theme-summer .cv-art { border-color: #1f3266; }
+.theme-summer .cv-places, .theme-summer .end-stats b, .theme-summer .next-book, .theme-summer .again { color: #3f6fb5; }
+.theme-summer .end-mark { color: #e0785a; }
+.theme-summer .pno { background: linear-gradient(#fdf8e600, #fdf8e6 55%); color: #3f6fb5; }
+.theme-summer .nav-btn { border-color: #f4c63d; }
+.theme-summer .where input { accent-color: #f4c63d; }
+.theme-summer .tile::after { content: '🦋'; position: absolute; font-size: 1.2rem; line-height: 1; transform: rotate(14deg); }
+.theme-summer .tile { position: relative; }
+.theme-summer .tile.left::after { right: -12px; top: -12px; }
+.theme-summer .tile.right::after { left: -12px; top: -12px; transform: rotate(-14deg) scaleX(-1); }
