@@ -9,78 +9,78 @@ export default {
   subtitle: 'A family, together again in Europe',
   places: 'Germany · Netherlands · Belgium · France',
   cover: 'amsterdam',
-  dedication: 'For our family, and every train we nearly missed.',
-  intro: 'Sixteen days, four countries and a great many trains. Our winter journey across Germany, the Netherlands, Belgium and a little of France, written down as it happened.',
+  dedication: "For the family that travelled from near and far to find each other again, and stayed close through every winter mile.",
+  intro: "Sixteen days, four countries and more trains than anyone could count. This is the winter our family met up again in Europe, written down as it happened.",
   chapters: [
-  { towns: ['Frankfurt','Mainz'], scene: 'frankfurt', glance: '📍 Frankfurt · Mainz  ·  ✈️ SQ330  ·  🔒 the lock bridge', dates: ['2026-12-16', '2026-12-17'], title: 'The Night Flight & the Lock Bridge',
+  { towns: ['Frankfurt','Mainz'], scene: 'frankfurt', glance: '📍 Frankfurt · Mainz  ·  ✈️ SQ330  ·  🔒 the lock bridge', dates: ['2026-12-16', '2026-12-17'], title: "The Night Flight & the Lock Bridge",
     text: [
-      'It began, as the best journeys do, at night. We left Singapore on SQ330 and woke to a grey German morning, landing at Frankfurt just before eleven.',
-      'There was no time to sleep it off. Bags dropped at the hotel, we took the train to Mainz for its cathedral and Christmas market and a late lunch of Korean chicken. Back in Frankfurt we wandered the Zeil, the Römerberg stalls and the river, and ended on the Eiserner Steg, the bridge heavy with lovers’ padlocks.'
-    ] },
-  { towns: ['Frankfurt','Köln'], scene: 'koln', glance: '📍 Frankfurt → Köln  ·  🏃 river run  ·  ⛪ the Dom', dates: ['2026-12-18'], title: 'A Run by the Main, a Cathedral by the Rhine',
+        "Our journey began the way the best ones do: at night, with a long flight on SQ330 and everyone pretending they would sleep. We woke to a grey German sky and landed in Frankfurt just before eleven, far too excited to be tired.",
+        "We dropped our bags and caught a train to Mainz for its great red cathedral, its Christmas market and a late lunch of Korean chicken. Back in Frankfurt we wandered the Zeil and the stalls on the Römerberg, then walked out onto the Eiserner Steg. Its railings are heavy with thousands of padlocks, each one a promise someone meant to keep."
+      ] },
+  { towns: ['Frankfurt','Köln'], scene: 'koln', glance: '📍 Frankfurt → Köln  ·  🏃 river run  ·  ⛪ the Dom', dates: ['2026-12-18'], title: "A Run by the Main, a Cathedral by the Rhine",
     text: [
-      'Morning started with a run along the river Main, past the Museum Embankment, the Römer, the old city tower and the glass towers of the banks, finishing at the station for breakfast.',
-      'We stopped at the Camii mosque, bought halal pizza for the road and boarded the ICE to Cologne. By afternoon the twin spires of the Kölner Dom stood over us, the Hohenzollern Bridge glittered with its own locks, and the Christmas markets glowed into the night.'
-    ] },
-  { towns: ['Bonn','Koblenz'], scene: 'koblenz', glance: '📍 Bonn · Koblenz  ·  🎹 Beethoven  ·  🚡 cable car  ·  🏰 fortress', dates: ['2026-12-19'], title: 'Beethoven, Haribo & a Cable Car over the Rhine',
+        "The morning opened with a run along the river Main, past the museums, the old Römer and the glittering towers of the banks, and ended, very sensibly, with breakfast at the station.",
+        "We stopped at the Camii mosque, bought halal pizza for the road and boarded the ICE to Cologne. By afternoon the twin spires of the Kölner Dom rose above us like something out of a legend. The Hohenzollern Bridge sparkled with its own locks, and the Christmas markets glowed late into the night."
+      ] },
+  { towns: ['Bonn','Koblenz'], scene: 'koblenz', glance: '📍 Bonn · Koblenz  ·  🎹 Beethoven  ·  🚡 cable car  ·  🏰 fortress', dates: ['2026-12-19'], title: "Beethoven, Haribo & a Cable Car over the Rhine",
     text: [
-      'We were out of Köln by twenty past seven. Bonn gave us breakfast at a bakery, Beethoven on his plinth and, at the Old Town Hall, couples stepping out newly married. There were bargains at TK Maxx, sweets at the Haribo store and lunch at a fish place.',
-      'Then on to Koblenz, where a cable car carried us high over the Rhine to the fortress of Ehrenbreitstein. From the top we could see the rivers meet. We walked the old town, took the train home and finished the day, as travellers must, with laundry.'
-    ] },
-  { towns: ['Utrecht','Schiphol','Leiden'], scene: 'welcome', glance: '📍 Utrecht · Schiphol · Leiden  ·  🎉 surprise welcome  ·  🎄 market', dates: ['2026-12-20'], title: 'A Surprise at Schiphol',
+        "We slipped out of Köln at twenty past seven. Bonn gave us warm bread, Beethoven on his pedestal and, at the Old Town Hall, couples stepping out newly married into the winter sun. There were bargains at TK Maxx, sweets at the Haribo store and a fishy lunch.",
+        "Then on to Koblenz, where a cable car lifted us high over the Rhine to the fortress of Ehrenbreitstein. From the top we watched two great rivers meet. We walked the old town, took the train home and ended the day the way all real travellers do: with laundry."
+      ] },
+  { towns: ['Utrecht','Schiphol','Leiden'], scene: 'welcome', glance: '📍 Utrecht · Schiphol · Leiden  ·  🎉 surprise welcome  ·  🎄 market', dates: ['2026-12-20'], title: "A Surprise at Schiphol",
     text: [
-      'We said goodbye to Germany and rolled into Utrecht by lunchtime. At half past two came the best moment of the trip so far: a surprise welcome at Schiphol.',
-      'Together at last, we went to Leiden and De Vink for an early dinner, then strolled through the Leiden Christmas market under the canal lights before heading back to Utrecht.'
-    ] },
-  { towns: ['Utrecht','Leiden','Delft'], scene: 'delft', glance: '📍 Utrecht · Leiden · Delft  ·  🕌 Sultan Ahmet  ·  🍜 Thai supper', dates: ['2026-12-21'], title: 'Domes, Towers & a Thai Supper',
+        "We said goodbye to Germany and rolled into Utrecht by lunchtime. Then, at half past two, came the moment the whole trip had been quietly waiting for: a surprise welcome at Schiphol. There were hugs and squeals, and a few happy tears.",
+        "Together at last, we went to Leiden for an early dinner at De Vink, then wandered the Leiden Christmas market while the canal lights shimmered on the water."
+      ] },
+  { towns: ['Utrecht','Leiden','Delft'], scene: 'delft', glance: '📍 Utrecht · Leiden · Delft  ·  🕌 Sultan Ahmet  ·  🍜 Thai supper', dates: ['2026-12-21'], title: "Domes, Towers & a Thai Supper",
     text: [
-      'Breakfast at seven, then two slow hours in Utrecht’s old town. By half past one we were in Leiden again at De Vink, and by half past two in Delft.',
-      'We visited the Sultan Ahmet Mosque, wandered the old town and its canals, stopped for coffee at Illy and ate at The Best Thai Food. The evening ended back in Utrecht with shopping at Hoog Catharijne.'
-    ] },
-  { towns: ['Rotterdam','Brussels','Lille'], scene: 'brussels', glance: '📍 Rotterdam · Brussels · Lille  ·  🍟 Grand-Place fries  ·  🇫🇷 a French evening', dates: ['2026-12-22'], title: 'Three Countries in a Day',
+        "Breakfast was at seven, followed by two unhurried hours in Utrecht’s old town. By half past one we were back in Leiden at De Vink, and an hour later in Delft.",
+        "We visited the Sultan Ahmet Mosque, then lost ourselves in Delft’s old town, all canals and crooked gables. There was coffee at Illy and a supper at The Best Thai Food that lived up to its name. The night ended back in Utrecht among the shops of Hoog Catharijne."
+      ] },
+  { towns: ['Rotterdam','Brussels','Lille'], scene: 'brussels', glance: '📍 Rotterdam · Brussels · Lille  ·  🍟 Grand-Place fries  ·  🇫🇷 a French evening', dates: ['2026-12-22'], title: "Three Countries in a Day",
     text: [
-      'We left Utrecht after coffee at Java and travelled by way of Rotterdam to Brussels. Lunch was fries by the Grand-Place, with its gilded guild houses, then a wander through the Winter Wonders market.',
-      'Not content with one country, we caught a train to Lille in France for its Christmas market, dinner at Krousty Bowl and shopping at Westfield. Then back to Brussels to sleep.'
-    ] },
-  { towns: ['Dinant','Gent','Brussels'], scene: 'dinant', glance: '📍 Dinant · Gent · Brussels  ·  🎷 the Meuse  ·  👑 Royal Palace gardens', dates: ['2026-12-23'], title: 'The Town Beneath the Cliff',
+        "After coffee at Java we left Utrecht and travelled by way of Rotterdam to Brussels. Lunch was a cone of fries beside the Grand-Place, where the guild houses gleam with so much gold they look almost invented. Then we wandered the Winter Wonders market.",
+        "Not content with two countries in one day, we caught a train to Lille in France for its Christmas market, dinner at Krousty Bowl and shopping at Westfield. Then we rode back to Brussels, quite certain we had stretched one day further than days are meant to go."
+      ] },
+  { towns: ['Dinant','Gent','Brussels'], scene: 'dinant', glance: '📍 Dinant · Gent · Brussels  ·  🎷 the Meuse  ·  👑 Royal Palace gardens', dates: ['2026-12-23'], title: "The Town Beneath the Cliff",
     text: [
-      'An early start and a delayed two-hour train brought us to Dinant, the little town on the Meuse that sits beneath its cliff and citadel. We explored and had lunch there.',
-      'By three we were in Gent, taking the tram from Sint-Pieters into a centre of spires and gabled houses, with time for shopping and coffee. That evening, back in Brussels, we saw the Winter Wonders lights, the Galeries Royales Saint-Hubert and the gardens of the Royal Palace, and were home by ten.'
-    ] },
-  { towns: ['Brussels','Amsterdam'], scene: 'amsterdam', glance: '📍 Brussels → Amsterdam  ·  🖼️ Museumplein  ·  🎄 a quiet Christmas', dates: ['2026-12-24', '2026-12-25'], title: 'Christmas in Amsterdam',
+        "An early start and a train that ran very late brought us at last to Dinant, a little town tucked along the Meuse beneath a towering cliff and its citadel. It was worth every delayed minute. We explored and had lunch there.",
+        "By three we were in Gent, taking the tram into a centre of spires and gabled houses, with time for shopping and coffee. Back in Brussels that evening we saw the Winter Wonders lights, the glass-roofed Galeries Royales Saint-Hubert and the gardens of the Royal Palace, and we were home by ten."
+      ] },
+  { towns: ['Brussels','Amsterdam'], scene: 'amsterdam', glance: '📍 Brussels → Amsterdam  ·  🖼️ Museumplein  ·  🎄 a quiet Christmas', dates: ['2026-12-24', '2026-12-25'], title: "Christmas in Amsterdam",
     text: [
-      'On Christmas Eve we ran past the Royal Palace and the park in Brussels one last time, checked out before noon and took the train north to Amsterdam. That evening we went to the Rijksmuseum and the Christmas market on Museumplein.',
-      'Christmas Day was slow and gentle. We had a late start, lunch at Centraal and a walk through the quiet holiday streets, then rested at the hotel before an afternoon stroll around Amsterdam Zuid.'
-    ] },
-  { towns: ['Amsterdam','Groningen'], scene: 'groningen', glance: '📍 Amsterdam → Groningen  ·  ✈️ first farewell  ·  🎡 Ferris wheel', dates: ['2026-12-26'], title: 'A Farewell & a Ferris Wheel',
+        "On Christmas Eve we ran past the Royal Palace and its park one last time, checked out before noon and took the train north to Amsterdam. That evening the Rijksmuseum stood lit up over the Christmas market on Museumplein.",
+        "Christmas Day was slow and gentle. We had a late start, lunch at Centraal and a walk through streets gone quiet for the holiday, then rested before an afternoon stroll around Amsterdam Zuid."
+      ] },
+  { towns: ['Amsterdam','Groningen'], scene: 'groningen', glance: '📍 Amsterdam → Groningen  ·  ✈️ first farewell  ·  🎡 Ferris wheel', dates: ['2026-12-26'], title: "A Storybook Town Called Groningen",
     text: [
-      'The day began with goodbyes, as we saw our first group of loved ones off to the airport. After coffee at Laundryboy in Zuid, we took the long train north to Groningen.',
-      'We met at the Grote Markt and checked in at The Market Hotel. After an Indonesian dinner at Dapoer Djamber we explored the winter market, rode the Ferris wheel above the rooftops and finished at the Forum.'
-    ] },
-  { towns: ['Groningen','Zwolle','Leiden','Amsterdam'], scene: 'zwolle', glance: '📍 Groningen · Zwolle · Leiden  ·  🍛 House of Kopi  ·  🏨 nhow RAI', dates: ['2026-12-27'], title: 'The Gate at Zwolle',
+        "The day began with a goodbye, as we saw our first group of loved ones off to the airport. After coffee at Laundryboy in Zuid we took the long train north to Groningen, not quite knowing what to expect.",
+        "What we found was a storybook town: pretty, lively and far more impressive than any of us had imagined. We met at the Grote Markt, checked in at The Market Hotel and had an Indonesian dinner at Dapoer Djamber. Then we explored the winter market, rode the Ferris wheel high above the glowing rooftops and ended at the Forum, with the whole town shining below."
+      ] },
+  { towns: ['Groningen','Zwolle','Leiden','Amsterdam'], scene: 'zwolle', glance: '📍 Groningen · Zwolle · Leiden  ·  🍛 House of Kopi  ·  🏨 nhow RAI', dates: ['2026-12-27'], title: "Zwolle Does Not Disappoint",
     text: [
-      'After breakfast and a last morning walk through Groningen, we checked out at eleven and broke the journey south at Zwolle. There we explored the old Hanseatic town and had lunch at House of Kopi, a taste of Indonesia.',
-      'By half past four we were back at De Vink in Leiden, and by half past six we had checked in at nhow RAI in Amsterdam for the final chapter.'
-    ] },
-  { towns: ['Amsterdam', 'Zandvoort'], scene: 'zandvoort', glance: '📍 Zandvoort · Amsterdam  ·  🌊 sea wind  ·  🏁 F1 circuit  ·  ⛸️ ice rink', dates: ['2026-12-28'], title: 'Sea Wind, a Silent Circuit & the Lights of Museumplein',
+        "We had one last morning walk through Groningen before checking out at eleven and heading south. We broke the journey at Zwolle, half expecting a quick stop, and Zwolle did not disappoint. Its old Hanseatic streets, grand town gate and cosy corners won us over at once.",
+        "Lunch at House of Kopi tasted a little of Indonesia. By half past four we were back at De Vink in Leiden, and by half past six we had checked in at nhow RAI in Amsterdam, ready for the final chapters."
+      ] },
+  { towns: ['Amsterdam', 'Zandvoort'], scene: 'zandvoort', glance: '📍 Zandvoort · Amsterdam  ·  🌊 sea wind  ·  🏁 F1 circuit  ·  ⛸️ ice rink', dates: ['2026-12-28'], title: "Sea Wind, a Silent Circuit & the Lights of Museumplein",
     text: [
-      'After breakfast at Doner Company we took the train to Zandvoort and walked the beach in a cold, fierce North Sea wind. Behind the dunes lay Circuit Zandvoort, home of the Dutch Grand Prix, quiet now after its final Formula 1 race that August.',
-      'Back in the city there was halal pizza at Centraal, then a visit to the Johan Cruijff ArenA and its gift shops. After dinner at Eazie and coffee at Lebkov & Sons we went back to Museumplein for the Moco garden and the ice rink, and the night ended at the RAI winter festival, right by our hotel.'
-    ] },
-  { towns: ['Amsterdam', 'Schiphol'], scene: 'books', glance: '📍 Amsterdam  ·  ✈️ two farewells  ·  📚 bookshops  ·  🍪 Van Stapele', dates: ['2026-12-29'], title: 'Two Farewells & a Hunt for Books',
+        "After breakfast at Doner Company we took the train to Zandvoort and walked the beach in a fierce North Sea wind that did its best to blow us back home. Behind the dunes lay Circuit Zandvoort, home of the Dutch Grand Prix and silent now after its final Formula 1 race that August.",
+        "Back in the city there was halal pizza at Centraal, then the Johan Cruijff ArenA and its gift shops. We had dinner at Eazie and coffee at Lebkov & Sons, then went to Museumplein for the Moco garden and the ice rink. The night ended at the RAI winter festival, right on our hotel’s doorstep."
+      ] },
+  { towns: ['Amsterdam', 'Schiphol'], scene: 'books', glance: '📍 Amsterdam  ·  ✈️ two farewells  ·  📚 bookshops  ·  🍪 Van Stapele', dates: ['2026-12-29'], title: "Two Farewells & a Hunt for Books",
     text: [
-      'The day began with a goodbye at Schiphol. Our eldest, who had lived here for five months on exchange, flew home first. Then we took the train to the Bloemenmarkt on the Singel. It was open, but winter had left it short of flowers and the shops were still shut, so we found coffee and went hunting for bookshops. The Dutch books were decorated to another level, far beyond their English editions. At Van Stapele there was no queue for once, and the kids loved the cookies.',
-      'After a rest at lunch, Poyito served some of the best chicken of the trip, in portions far too big for the three of us left. A quick metro ride took us into town for souvenirs: HEMA, pindakaas and the Gen Z stores. In the evening we went back to Schiphol to see our second daughter off on her late flight home via Doha, then had a quiet café supper at nhow and an early night.'
-    ] },
-  { towns: ['Amsterdam', 'Schiphol'], scene: 'rain', glance: '📍 Amsterdam → Schiphol  ·  🌧️ drenched  ·  📖 five books', dates: ['2026-12-30'], title: 'Rain, a Ship’s Graveyard & the Last Bookmark',
+        "The day began with a goodbye at Schiphol as our eldest, who had spent the last months studying here, flew home first. Then we went to the Bloemenmarkt on the Singel. It was open but short of flowers in winter, so we found coffee and went hunting for bookshops instead. Dutch books, we discovered, are decorated to another level entirely. At Van Stapele, for once, there was no queue, and the cookies vanished almost at once.",
+        "After a rest, Poyito served some of the best chicken of the trip, in portions far too big for the three of us left. We took a quick metro into town for souvenirs: HEMA, pindakaas and the Gen Z stores. In the evening we went back to Schiphol to see our second daughter off on her late flight home via Doha, then had a quiet supper at nhow and an early night."
+      ] },
+  { towns: ['Amsterdam', 'Schiphol'], scene: 'rain', glance: '📍 Amsterdam → Schiphol  ·  🌧️ drenched  ·  📖 five books', dates: ['2026-12-30'], title: "Rain, a Ship’s Graveyard & the Last Bookmark",
     text: [
-      'Our last morning greeted us with heavy rain. We checked out early, ran for the train and arrived at Schiphol drenched. On the way I read one of the five books bought on this trip, a family tradition, and learned that Schiphol may mean “ship hole”, from the ships said to have been lost here when this land was still a great lake.',
-      'There was time for last-minute shopping, more pindakaas and some bookmarks to keep the stories in. And so, fifteen days after it began, our winter journey across Europe came to an end.'
-    ] },
-  { towns: ['Singapore'], scene: 'home', glance: '📍 Singapore  ·  ✈️ a bumpy last leg  ·  🏠 home', dates: ['2026-12-31'], title: 'Homeward, Through the Bumps',
+        "Our last morning greeted us with a downpour. We checked out early, dashed for the train and arrived at Schiphol thoroughly drenched. On the way I read one of the five books bought on this trip, a family tradition, and learned that Schiphol may mean “ship hole”, from the ships said to have been lost here when this land was still a great lake.",
+        "There was just enough time for more pindakaas and a handful of bookmarks to keep the stories in. And so, fifteen days after it began, our winter journey across Europe came quietly to its end."
+      ] },
+  { towns: ['Singapore'], scene: 'home', glance: '📍 Singapore  ·  ✈️ a bumpy last leg  ·  🏠 home', dates: ['2026-12-31'], title: "Homeward, Through the Bumps",
     text: [
-      'The last leg was a bumpy one, with turbulence much of the way, but we enjoyed it all the same. Around us were many fellow passengers who were also coming home for the new year.',
-      'We touched down in Singapore half an hour early, before six in the morning, into the warm air of home on the last day of the year. Fifteen days, four countries, two farewells, five new books and more trains than we could count: the winter tale was complete.'
-    ] }
+        "The last leg was a bumpy one, with the aeroplane rattling through turbulence much of the way, but we enjoyed it all the same, surrounded by fellow passengers also hurrying home for the new year.",
+        "We touched down in Singapore half an hour early, before six in the morning, into the warm air of home on the last day of the year. It had been fifteen days in four countries, with two farewells, five new books and more trains than anyone could count. The winter tale was complete."
+      ] }
 ]
 };

@@ -37,10 +37,17 @@ function pagesOf(b) {
       <p class="small">Chapters will appear here once they are written.</p></div>` });
     return P;
   }
+  if (b.dedication) P.push({ kind: 'dedication', html: `<div class="dedi">
+      <div class="dedi-orn">✦ ❦ ✦</div>
+      <div class="dedi-kick">Dedicated</div>
+      <p class="dedi-text">${esc(b.dedication)}</p>
+      <div class="dedi-art">${storyTile(b.cover, b.title)}</div>
+      <div class="dedi-sign">Family Luggage’s Stories</div></div>` });
+  const first = P.length + 2;
   P.push({ kind: 'contents', html: `<div class="pg-kick">Before we begin</div><h2>Contents</h2>
     <p class="lead">${esc(b.intro)}</p>
-    <ol class="toc">${b.chapters.map((c, i) => `<li><a href="#/${b.id}/${i + 3}"><span class="toc-n">${ROMAN[i]}</span><span class="toc-t">${esc(c.title)}</span><span class="toc-d">${span(c.dates)}</span></a></li>`).join('')}</ol>
-    ${b.dedication ? `<p class="dedication">${esc(b.dedication)}</p>` : ''}` });
+    <ol class="toc">${b.chapters.map((c, i) => `<li><a href="#/${b.id}/${i + first}"><span class="toc-n">${ROMAN[i]}</span><span class="toc-t">${esc(c.title)}</span><span class="toc-d">${span(c.dates)}</span></a></li>`).join('')}</ol>
+` });
   b.chapters.forEach((c, i) => {
     const side = i % 2 ? 'right' : 'left';
     P.push({ kind: 'chapter', title: c.title, html: `
