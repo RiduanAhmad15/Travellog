@@ -30,4 +30,4 @@ Use **🔗 Copy link to this page** under the book.
 Every push to `main` deploys to Cloudflare Workers through GitHub Actions.
 Needs the repository secret `CLOUDFARE_API_TOKEN_NEW5DEC26` (or `CLOUDFLARE_API_TOKEN`).
 
-Version v0.6 · Jan 2027
+Version v0.7 · Jan 2027

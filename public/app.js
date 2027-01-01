@@ -57,6 +57,7 @@ function pagesOf(b) {
         <figure class="tile ${side}">${storyTile(c.scene, c.title)}</figure>
         ${c.text.map((t, j) => `<p${j === 0 ? ' class="drop"' : ''}>${esc(t)}</p>`).join('')}
       </div>
+      ${c.notes?.length ? `<aside class="notes"><div class="notes-h">✨ Did you know?</div><ul>${c.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></aside>` : ''}
       ${c.glance ? `<div class="glance">${esc(c.glance)}</div>` : ''}` });
   });
   const towns = new Set(b.chapters.flatMap(c => c.towns || []));

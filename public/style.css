@@ -144,3 +144,12 @@ a { color: inherit; }
 .theme-summer .dedi-orn, .theme-summer .dedi-sign { color: #3f6fb5; }
 .theme-summer .dedi-text { color: #1f3266; }
 .theme-summer .dedi-art { background: #f4c63d; border-color: #1f3266; }
+
+/* did-you-know box */
+.notes { margin: 4px 0 10px; padding: 10px 12px 8px; background: #fff9e8; border-left: 4px solid var(--mustard); border-radius: 4px 10px 10px 4px; box-shadow: 0 2px 0 #2e241812; }
+.notes-h { font: 700 .74rem var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--rust); margin-bottom: 4px; }
+.notes ul { margin: 0; padding-left: 1.1em; }
+.notes li { font-size: .9rem; line-height: 1.55; color: #4a3b28; margin: 0 0 .45em; }
+.theme-summer .notes { background: #eef4fb; border-left-color: #3f6fb5; }
+.theme-summer .notes-h { color: #3f6fb5; }
+.theme-summer .notes li { color: #2b2f45; }
