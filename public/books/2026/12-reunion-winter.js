@@ -52,15 +52,16 @@ export default {
         "The two of us had kept a secret for weeks. Our second daughter was flying in from Singapore, and we hadn’t told any of the four children until very nearly the moment itself. We said goodbye to Germany, rolled into Utrecht by lunchtime and hurried to Schiphol.",
         "We arrived a few minutes late. Our second daughter had already cleared customs and was looking about for us, and our eldest, coming from Leiden, had been held up buying biscuits. Then, in a flurry of waving, gasps and hugs, everyone found everyone, and for the first time in months the whole family stood together in one place. We took her luggage back to De Vink, then went out for burgers and shakes near Leiden Centraal and wandered through Leiden’s Christmas markets, glowing along the canals. We were all together at last."
       ] },
-  { towns: ['Utrecht','Leiden','Delft'], scene: 'delft', glance: '📍 Utrecht · Leiden · Delft  ·  🕌 Sultan Ahmet  ·  🍜 Thai supper', dates: ['2026-12-21'], title: "Domes, Towers & a Thai Supper",
+  { towns: ['Utrecht','Leiden','Delft'], scene: 'delft', glance: '📍 Utrecht · Leiden · Delft  ·  🕌 Sultan Ahmet  ·  🏺 Delft Blue  ·  👫 cousins’ reunion  ·  ✨ Christmas lights', dates: ['2026-12-21'], title: "Delft Blue & a Cousins’ Reunion",
     notes: [
         "Utrecht’s Dom Tower is the tallest church tower in the Netherlands: 112 metres and 465 steps.",
-        "Delft is the home of Delft Blue pottery and of the painter Johannes Vermeer. Dutch royals are buried in the crypt of its Nieuwe Kerk.",
-        "Hoog Catharijne, one of the country’s biggest shopping centres, connects straight to Utrecht Centraal station."
+        "Delft Blue pottery began in the 1600s, when Delft potters copied the blue-and-white porcelain that Dutch ships brought home from China. Royal Delft, founded in 1653, still paints it by hand.",
+        "Johannes Vermeer lived and painted in Delft. His View of Delft shows the town from across the water around 1660. Dutch royals are buried in the crypt of the Nieuwe Kerk."
       ],
       text: [
-        "Breakfast was at seven, followed by two unhurried hours in Utrecht’s old town. By half past one we were back in Leiden at De Vink, and an hour later in Delft.",
-        "We visited the Sultan Ahmet Mosque, then lost ourselves in Delft’s old town, all canals and crooked gables, with a Christmas market twinkling in the square. There was coffee at Illy and a supper at The Best Thai Food that lived up to its name. The night ended back in Utrecht among the shops of Hoog Catharijne."
+        "Breakfast was at seven, followed by two unhurried hours in Utrecht’s old town. By half past one we were back in Leiden at De Vink, and an hour later we stepped off the train in Delft, a town that seems to have been painted in blue and white.",
+        "We visited the Sultan Ahmet Mosque, then wandered Delft’s old town, all canals and crooked gables. This is the town of Delft Blue, the hand-painted pottery that fills its shop windows with windmills, tulips and tiny ships. It was also the home of the painter Johannes Vermeer, whose soft Dutch light still seems to hang over the streets.",
+        "Then came a lovely surprise of its own: a mini reunion. Two cousins who were passing through Europe, from London to Brugge and now to Den Haag, met us in Delft. We squeezed around a table at Illy for coffee and stories, then shared a supper at The Best Thai Food that lived up to its name. Afterwards we strolled back to the station together under Delft’s Christmas lights, the market twinkling in the square. The night ended back in Utrecht among the shops of Hoog Catharijne."
       ] },
   { towns: ['Rotterdam','Brussels','Lille'], scene: 'brussels', glance: "📍 Rotterdam · Brussels · Lille  ·  🍟 Grand-Place fries  ·  🎄 two more markets  ·  🇫🇷 a French evening", dates: ['2026-12-22'], title: "Three Countries in a Day",
     notes: [
