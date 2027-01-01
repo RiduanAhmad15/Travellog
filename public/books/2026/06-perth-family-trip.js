@@ -9,7 +9,7 @@ export default {
   places: 'Perth · Albany · Margaret River · Fremantle',
   cover: 'perth',
   theme: 'summer',
-  dedication: 'For the family in the Kia Carnival, and for the one who did the driving.',
+  dedication: 'For the family that stays together, and supports each other in every adventure.',
   intro: 'Eight days, one very large car and the whole south-west corner of Australia to explore. There were windy headlands, giant trees, chocolate, fish and chips and a great deal of coffee, all of it in winter sunshine.',
   chapters: [
     { towns: ['Singapore', 'Perth', 'Williams', 'Mount Barker', 'Albany'], scene: 'waroad', dates: ['2026-06-14'],
