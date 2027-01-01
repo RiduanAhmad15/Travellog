@@ -8,7 +8,7 @@ Books are kept in year folders: `public/books/<year>/<month>-<adventure>.js`.
 **2026**
 - 12 · **The Reunion Winter**: a family, together again in Europe (14 chapters)
 - 08 · **The Send-Off Summer**: settling our eldest into her exchange abroad (11 chapters, Van Gogh-inspired art)
-- 06 · **The Perth Family Escape**: placeholder
+- 06 · **The Perth Family Escape**: a winter road trip through the wild south-west (8 chapters)
 - 06 · **Jakarta Days**: placeholder
 
 **2025**
@@ -30,4 +30,4 @@ Use **🔗 Copy link to this page** under the book.
 Every push to `main` deploys to Cloudflare Workers through GitHub Actions.
 Needs the repository secret `CLOUDFARE_API_TOKEN_NEW5DEC26` (or `CLOUDFLARE_API_TOKEN`).
 
-Version v0.4 · Jan 2027
+Version v0.5 · Jan 2027
